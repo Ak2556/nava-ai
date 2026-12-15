@@ -4,8 +4,8 @@ app = "nava-backend"   # your Fly app name
   builder = "paketobuildpacks/builder:base"
 
 [env]
-  SECRET_KEY = "REDACTED"
-  OPENROUTER_API_KEY = "sk-or-v1-REDACTED"
+  # Secrets live in Fly, not here:
+  # fly secrets set SECRET_KEY=... OPENROUTER_API_KEY=...
 
 [[services]]
   # directly run your FastAPI entrypoint

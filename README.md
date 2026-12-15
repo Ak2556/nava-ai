@@ -1,21 +1,9 @@
 # Nava AI
 
 <p align="center">
-  <a href="https://github.com/Ak2556/nava-ai/actions"><img src="https://img.shields.io/badge/CI-passing-brightgreen?style=flat-square" alt="CI Status" /></a>
-  <img src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square" alt="License" />
-  <a href="#quickstart"><img src="https://img.shields.io/badge/docker-ready-blue?style=flat-square" alt="Docker" /></a>
-</p>
-
-<p align="center">
   <b>Meet Nava AI — Your AI Co-Founder</b><br>
   <i>Score your startup ideas. Store your second brain. Get weekly insights. Build faster, smarter, better — with Nava.</i>
 </p>
-
-<p align="center">
-  <img src="docs/demo.gif" alt="Nava AI Demo" width="600"/>
-</p>
-
----
 
 Table of Contents
 

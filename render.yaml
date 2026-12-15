@@ -13,9 +13,9 @@ services:
     startCommand: uvicorn main:app --host 0.0.0.0 --port 10000
     envVars:
       - key: SECRET_KEY
-        value: REDACTED
+        sync: false   # set in the Render dashboard
       - key: OPENROUTER_API_KEY
-        value: sk-or-v1-REDACTED
+        sync: false   # set in the Render dashboard
 
   # ────────────────────────────────────────────────────────────
   # 2) Next.js frontend (static export)
